@@ -6,7 +6,7 @@
 ### 💻 Estudante de Desenvolvimento de Sistemas | Desenvolvedor Web e mobile |  Desenvolvedor de Sistemas
 
 <p>
-  <img src="https://img.shields.io/badge/📍-SUA_CIDADE-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/📍--BrasíliaDF-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/📧-SEU_EMAIL-red?style=for-the-badge">
 </p>
 
