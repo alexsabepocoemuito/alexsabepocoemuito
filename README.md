@@ -45,17 +45,6 @@ Exemplo:
 
 </div>
 
-------------------------------------------------------------------
-
-# 📈 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight"/>
-
-</div>
 
 ------------------------------------------------------------------
 
@@ -80,9 +69,11 @@ https://github.com/SEU_USUARIO/PROJETO
 
 ## ☕ Projeto 2
 
+Café_Central-OFC
+
 **Descrição:**
 
-Escreva uma breve descrição.
+O Café Central é uma cafeteria fictícia localizada em uma região de grande circulação de pessoas.
 
 **Tecnologias:**
 
@@ -92,15 +83,17 @@ Escreva uma breve descrição.
 - MySQL
 
 🔗 Repositório:
-https://github.com/SEU_USUARIO/PROJETO
+https://github.com/alexsabepocoemuito/Cafe_Central-OFC
 
 ------------------------------------------------------------------
 
 ## 📱 Projeto 3
 
+Café Central-móvel-OFC
+
 **Descrição:**
 
-Escreva uma breve descrição.
+Café-Central desenvolvido com react
 
 **Tecnologias:**
 
@@ -109,8 +102,7 @@ Escreva uma breve descrição.
 - MySQL
 
 🔗 Repositório:
-https://github.com/SEU_USUARIO/PROJETO
-
+https://github.com/alexsabepocoemuito/Cafe-Central-mobile-OFC
 ------------------------------------------------------------------
 
 #  Objetivos
