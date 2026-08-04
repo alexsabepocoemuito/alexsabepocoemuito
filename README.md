@@ -7,7 +7,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/📍--BrasíliaDF-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/📧-SEU_EMAIL-red?style=for-the-badge">
+  <img src="https://img.shields.io/badge/📧-alxandrefaz@gmail.com-red?style=for-the-badge">
 </p>
 
 <p>
