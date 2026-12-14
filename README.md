@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td width="12" valign="top">
-<img src="./assets/barra-vermelha.svg" width="6" height="900" alt="">
+<img src="/assets/barra-vermelha.svg" width="6" height="900" alt="">
 </td>
 <td valign="top">
 <h1 align="center">Alexandre Marques</h1>
