@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="imagemgit2.0.png" width="100%">
-# 👋 Olá, eu sou [ALEXANDRE MARQUES]
+# 👋 Olá, eu sou ALEXANDRE MARQUES
 
 ### 💻 Estudante de Desenvolvimento de Sistemas | Desenvolvedor Web e mobile |  Desenvolvedor de Sistemas
 
@@ -11,7 +11,7 @@
 </p>
 
 <p>
-<a href="SEU_LINKEDIN">
+<a href="www.linkedin.com/in/alexandre-marques-4839bb426">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
