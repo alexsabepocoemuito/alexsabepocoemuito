@@ -1,110 +1,70 @@
-<div align="center">
 
-<img src="imagemgit2.0.png" width="100%">
-# 👋 Olá, eu sou ALEXANDRE MARQUES
 <table>
 <tr>
-<td><img src="./assets/barra-vermelha.svg" alt=""></td>
-
-<td>
-
-<h2 align="center">Alexandre Marques</h2>
+<td width="12" valign="top">
+<img src="./assets/barra-vermelha.svg" width="6" height="900" alt="">
+</td>
+<td valign="top">
+<h1 align="center">Alexandre Marques</h1>
 <p align="center">Desenvolvedor de Sistemas | Web e Mobile</p>
-
 <hr>
 
-### Sobre mim
-Desenvolvedor interessado em desenvolvimento web, mobile e criação de soluções digitais.
-
-### Tecnologias
-JavaScript · React Native · Node.js · MySQL
-
-### Projetos
-Café Central · MundoVault
-
-</td>
-
-<td><img src="./assets/barra-vermelha.svg" alt=""></td>
-</tr>
-</table>
-
-### 💻 Estudante de Desenvolvimento de Sistemas | Desenvolvedor Web e mobile |  Desenvolvedor de Sistemas
-
+<h2>Sobre mim</h2>
 <p>
   <img src="https://img.shields.io/badge/📍--BrasíliaDF-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/📧-alxandrefaz@gmail.com-red?style=for-the-badge">
 </p>
 
 <p>
-<a href="www.linkedin.com/in/alexandre-marques-4839bb426">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+Sou estudante de Desenvolvimento de Sistemas e uma pessoa curiosa, que gosta de aprender, explorar novas ideias e entender como as coisas funcionam. Tenho interesse por tecnologia, criatividade e projetos que envolvam colocar conhecimentos em prática.
 
-<a href="https://github.com/alexsabepocoemuito">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-</a>
+Gosto de experimentar coisas novas, enfrentar desafios e descobrir diferentes maneiras de resolver problemas. Estou sempre buscando aprender algo diferente e ampliar meus horizontes, tanto dentro quanto fora da tecnologia.
 </p>
 
-</div>
+<h2>Tecnologias</h2>
 
-------------------------------------------------------------------
-
-# 👨‍💻 Sobre mim
-
-
-
-Exemplo:
-
-- 🎓 Cursando Desenvolvimento de Sistemas🎓
-- 📚 Aprendendo HTML, CSS, JavaScript e Banco de Dados
-- Buscando oportunidades para crescer como desenvolvedor
-- 💡 Gosto de criar sites e aplicações web 💡
-
-------------------------------------------------------------------
-
-# 🚀 Tecnologias
-
+<p align="center">
+JavaScript · React Native ·Node.js · MySQL
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,php,react,nodejs,mysql,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,react,nodejs,mysql,git,github,vscode"/>
 
 </div>
 
+</p>
 
-------------------------------------------------------------------
+<h3>Projetos</h3>
 
-# 📂 Projetos
+<p> Café Central <br> MundoVault (Em criaçao) <br> CONRAD</p>
 
-🔗 Repositório:
-https://github.com/SEU_USUARIO/PROJETO
 
-🔗 Repositório:
-https://github.com/alexsabepocoemuito/Cafe_Central-OFC
-
-🔗 Repositório:
-https://github.com/alexsabepocoemuito/Cafe-Central-mobile-OFC
-------------------------------------------------------------------
-
-#  Objetivos
-
--  Aprender novas tecnologias
--  Desenvolver projetos completos
--  Conseguir estágio na área de tecnologia
--  Evoluir como desenvolvedor(a)
-
-------------------------------------------------------------------
-
-# 📫 Contato
-
+<h3>Contato📫<h3>
 <div align="center">
 
 <a href="mailto:alxandrefaz@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
-
+<separçao>
 <a href="https://github.com/alexsabepocoemuito">
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
 </a>
-
 </div>
+
+
+
+
+
+
+
+
+
+
+</td>
+
+<td width="12" valign="top">
+<img src="./assets/barra-vermelha.svg" width="6" height="900" alt="">
+</td>
+</tr>
+</table>
+
 
