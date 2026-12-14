@@ -50,56 +50,11 @@ Exemplo:
 
 # 📂 Projetos
 
-## 🌐 Projeto 1
-
-**Descrição:**
-
-Escreva uma breve descrição do projeto.
-
-**Tecnologias:**
-
-- HTML
-- CSS
-- JavaScript
-
 🔗 Repositório:
 https://github.com/SEU_USUARIO/PROJETO
 
-------------------------------------------------------------------
-
-## ☕ Projeto 2
-
-Café_Central-OFC
-
-**Descrição:**
-
-O Café Central é uma cafeteria fictícia localizada em uma região de grande circulação de pessoas.
-
-**Tecnologias:**
-
-- HTML
-- CSS
-- JavaScript
-- MySQL
-
 🔗 Repositório:
 https://github.com/alexsabepocoemuito/Cafe_Central-OFC
-
-------------------------------------------------------------------
-
-## 📱 Projeto 3
-
-Café Central-móvel-OFC
-
-**Descrição:**
-
-Café-Central desenvolvido com react
-
-**Tecnologias:**
-
-- React
-- Node.js
-- MySQL
 
 🔗 Repositório:
 https://github.com/alexsabepocoemuito/Cafe-Central-mobile-OFC
@@ -128,12 +83,3 @@ https://github.com/alexsabepocoemuito/Cafe-Central-mobile-OFC
 
 </div>
 
----
-
-<div align="center">
-
-### ⭐ Obrigado pela visita!
-
-Se gostou dos meus projetos, deixe uma ⭐ nos repositórios!
-
-</div>
