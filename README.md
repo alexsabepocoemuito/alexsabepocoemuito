@@ -1,13 +1,6 @@
+<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png" align="left" width="6" height="825" alt="">
+<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png" align="right" width="6" height="825" alt="">
 
-<table>
-<tr>
-<td width="12" valign="top">
-<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png"
-     width="6"
-     height="1100"
-     alt="">
-</td>
-<td valign="top">
 <h1 align="center">Alexandre Marques</h1>
 <p align="center">Estudante de Desenvolvimento de Sistemas | Web e Mobile</p>
 <hr>
@@ -50,13 +43,3 @@ CONRAD
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
 </a>
 </p>
-</td>
-<td width="12" valign="top">
-<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png"
-     width="6"
-     height="1100"
-     alt="">
-</td>
-
-</tr>
-</table>
