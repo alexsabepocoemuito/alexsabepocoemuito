@@ -2,7 +2,7 @@
 <table>
 <tr>
 <td width="12" valign="top">
-<img src="./assets/barra-vermelha.png"
+<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png"
      width="6"
      height="1100"
      alt="">
@@ -52,7 +52,7 @@ CONRAD
 </p>
 </td>
 <td width="12" valign="top">
-<img src="./assets/barra-vermelha.png"
+<img src="https://raw.githubusercontent.com/alexsabepocoemuito/alexsabepocoemuito/main/assets/barra-vermelha.png"
      width="6"
      height="1100"
      alt="">
