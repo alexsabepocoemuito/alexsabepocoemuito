@@ -2,6 +2,31 @@
 
 <img src="imagemgit2.0.png" width="100%">
 # 👋 Olá, eu sou ALEXANDRE MARQUES
+<table>
+<tr>
+<td><img src="./assets/barra-vermelha.svg" alt=""></td>
+
+<td>
+
+<h2 align="center">Alexandre Marques</h2>
+<p align="center">Desenvolvedor de Sistemas | Web e Mobile</p>
+
+<hr>
+
+### Sobre mim
+Desenvolvedor interessado em desenvolvimento web, mobile e criação de soluções digitais.
+
+### Tecnologias
+JavaScript · React Native · Node.js · MySQL
+
+### Projetos
+Café Central · MundoVault
+
+</td>
+
+<td><img src="./assets/barra-vermelha.svg" alt=""></td>
+</tr>
+</table>
 
 ### 💻 Estudante de Desenvolvimento de Sistemas | Desenvolvedor Web e mobile |  Desenvolvedor de Sistemas
 
